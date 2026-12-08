@@ -1,16 +1,44 @@
-# React + Vite
+# Order Management Analytics Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An interactive order management analytics dashboard built with **React**, **Vite**, **Material UI**, and **Recharts**, featuring real-time KPI cards, trend and status charts, multi-criteria filtering, and a recent orders table.
 
-Currently, two official plugins are available:
+**Live Demo:** https://react-dashboard-beta-mauve.vercel.app/  
+**Repository:** https://github.com/nilimeshbasu/React-Dashboard-
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **KPI Summary Widgets:** Track **Revenue**, **Sales (Units)**, **Orders**, and **Customers** dynamically as filters update.
+- **Data Visualizations:**
+  - **Revenue & Sales Trend:** Interactive Recharts line chart tracking revenue and units over time.
+  - **Order Status Breakdown:** Recharts pie chart showing order counts across statuses.
+- **Status Indicators:** Color-coded chips for **Completed**, **Processing**, **Pending**, and **Cancelled** orders.
+- **Interactive Filtering:** Filter orders by **Date Range** (All Dates, Last 7 Days, Last 14 Days, Last 30 Days), **Category**, and **Status**.
+- **Recent Orders Table:** Responsive Material UI table displaying order ID, customer, category, date, units, amount, and status.
 
-## Expanding the Oxlint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Tech Stack
+
+- **Frontend:** React, JavaScript (ES6+)
+- **UI Components:** Material UI (`@mui/material`, `@mui/icons-material`, `@emotion/react`, `@emotion/styled`)
+- **Charts:** Recharts (`recharts`)
+- **Build Tool:** Vite
+- **Deployment:** Vercel
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v18 or higher recommended)
+- npm
+
+### Installation & Local Development
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/nilimeshbasu/React-Dashboard-.git](https://github.com/nilimeshbasu/React-Dashboard-.git)
+   cd
